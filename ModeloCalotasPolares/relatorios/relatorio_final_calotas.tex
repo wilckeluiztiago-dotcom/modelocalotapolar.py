@@ -1,0 +1,69 @@
+
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{a4paper, margin=2.5cm}
+
+\title{Relatório de Simulação: Derretimento das Calotas Polares e AMOC}
+\author{Luiz Tiago Wilcke}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introdução}
+Este relatório apresenta os resultados numéricos da simulação do modelo acoplado oceano-atmosfera-gelo para o Atlântico Norte. O modelo utiliza equações primitivas de Navier-Stokes, termodinâmica avançada (TEOS-10/EOS-80) e dinâmica de gelo viscoso-plástica.
+
+\section{Parâmetros da Simulação}
+\begin{itemize}
+    \item Resolução Horizontal: 50 km
+    \item Cenário Climático: SSP5-8.5
+    \item Duração: 100 anos
+\end{itemize}
+
+\section{Resultados Numéricos}
+Os principais indicadores climáticos ao final da simulação são:
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{|l|c|}
+\hline
+\textbf{Parâmetro} & \textbf{Valor Final} \\ \hline
+Volume de Gelo Ártico & 5.52e+03 km3 \\ \hline
+Temperatura Sup. Média & 9.45 C \\ \hline
+Transporte AMOC & 0.0 Sv \\ \hline
+Nível do Mar (Contrib.) & 0.778 m \\ \hline
+\end{tabular}
+\caption{Resumo dos resultados finais.}
+\end{table}
+
+\section{Análise Gráfica}
+Abaixo apresentamos a evolução temporal das variáveis de estado e mapas finais.
+
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{/home/luiztiagowilcke188/Área de trabalho/Projetos/ModeloCalotasPolares/graficos/painel_climatico_resumo.png}
+    \caption{Visualização gerada automaticamente pelo modelo.}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{/home/luiztiagowilcke188/Área de trabalho/Projetos/ModeloCalotasPolares/graficos/amoc_evolucao.png}
+    \caption{Visualização gerada automaticamente pelo modelo.}
+\end{figure}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.8\textwidth]{/home/luiztiagowilcke188/Área de trabalho/Projetos/ModeloCalotasPolares/graficos/mapa_temp_final.png}
+    \caption{Visualização gerada automaticamente pelo modelo.}
+\end{figure}
+
+\section{Conclusão}
+A simulação indica tendências significativas de degelo e enfraquecimento da AMOC sob o cenário forçado.
+\end{document}
